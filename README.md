@@ -182,18 +182,18 @@ class Irwanx {
 <!--START_SECTION:waka-->
 
 ```rust
-From: 30 January 2024 - To: 06 December 2026
+From: 30 January 2024 - To: 07 December 2026
 
-Total Time: 2,065 hrs 37 mins
+Total Time: 2,068 hrs 16 mins
 
-JavaScript         667 hrs 42 mins       >>>>>>>>-----------------   31.59 %
-PHP                435 hrs 11 mins       >>>>>--------------------   20.59 %
-TypeScript         428 hrs 13 mins       >>>>>--------------------   20.26 %
+JavaScript         667 hrs 42 mins       >>>>>>>>-----------------   31.54 %
+PHP                435 hrs 16 mins       >>>>>--------------------   20.56 %
+TypeScript         430 hrs 13 mins       >>>>>--------------------   20.32 %
 Python             82 hrs 30 mins        >------------------------   03.90 %
-Dart               79 hrs 14 mins        >------------------------   03.75 %
-Markdown           50 hrs 46 mins        >------------------------   02.40 %
+Dart               79 hrs 14 mins        >------------------------   03.74 %
+Markdown           50 hrs 50 mins        >------------------------   02.40 %
 EJS                50 hrs 36 mins        >------------------------   02.39 %
-Other              48 hrs 20 mins        >------------------------   02.29 %
+Other              48 hrs 30 mins        >------------------------   02.29 %
 ```
 
 <!--END_SECTION:waka-->
