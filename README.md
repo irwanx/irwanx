@@ -182,7 +182,7 @@ class Irwanx {
 <!--START_SECTION:waka-->
 
 ```rust
-From: 30 January 2024 - To: 10 December 2026
+From: 30 January 2024 - To: 11 December 2026
 
 Total Time: 2,068 hrs 35 mins
 
